@@ -1,82 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grid Repeater with Numbers</title>
+    <title>Этапы создания веб-проекта — Практическая работа №4</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Open+Sans:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <div class="header__container">
-            <a href="#" class="logo">logo</a>
-            <a href="#" class="menu-btn" aria-label="Меню">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                    <rect y="4" width="24" height="2" fill="#111111"></rect>
-                    <rect y="11" width="24" height="2" fill="#111111"></rect>
-                    <rect y="18" width="24" height="2" fill="#111111"></rect>
-                </svg>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand">
+                <span class="brand__accent">Web</span>Craft
             </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="siteNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </div>
+
+        <nav class="site-nav" id="siteNav" aria-label="Основная навигация">
+            <div class="container site-nav__inner">
+                <a href="#workflow" class="site-nav__link">Этапы работы</a>
+                <a href="#step-1" class="site-nav__link">01. Брифинг</a>
+                <a href="#step-3" class="site-nav__link">03. Дизайн</a>
+                <a href="#step-6" class="site-nav__link">06. Публикация</a>
+                <a href="#about" class="site-nav__link">О проекте</a>
+            </div>
+        </nav>
     </header>
 
-    <main class="main-section">
-        <div class="sheet">
-            <div class="bg-blob" aria-hidden="true">
-                <svg viewBox="0 0 160 150" preserveAspectRatio="none">
-                    <path d="M 74 1
-                             C 92 1, 98 11, 114 13
-                             C 138 16, 158 38, 158 72
-                             C 158 106, 128 131, 96 129
-                             C 78 128, 66 119, 44 120
-                             C 18 121, 1 106, 1 82
-                             C 1 60, 18 46, 36 39
-                             C 44 36, 48 1, 74 1 Z"
-                          fill="#bedde5"></path>
+    <main class="workflow-section" id="workflow">
+        <div class="container workflow-container">
+            <div class="decor-shape" aria-hidden="true">
+                <svg viewBox="0 0 800 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M420 24C565 18 712 108 756 248C800 388 738 564 606 644C474 724 278 708 164 624C50 540 16 388 46 254C76 120 275 30 420 24Z" fill="rgba(255, 255, 255, 0.24)"/>
                 </svg>
             </div>
 
-            <div class="cards-wrapper">
-                <div class="cards-grid">
-                    <article class="card">
-                        <h2 class="card__number">01</h2>
-                        <p class="card__text">Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-                    </article>
-                    <article class="card">
-                        <h2 class="card__number">02</h2>
-                        <p class="card__text">Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-                    </article>
-                    <article class="card">
-                        <h2 class="card__number">03</h2>
-                        <p class="card__text">Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-                    </article>
-                    <article class="card">
-                        <h2 class="card__number">04</h2>
-                        <p class="card__text">Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-                    </article>
-                    <article class="card">
-                        <h2 class="card__number">05</h2>
-                        <p class="card__text">Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-                    </article>
-                    <article class="card">
-                        <h2 class="card__number">06</h2>
-                        <p class="card__text">Sample text. Click to select the text box. Click again or double click to start editing the text. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-                    </article>
-                </div>
+            <header class="section-header">
+                <span class="section-tag">Практическая работа №4</span>
+                <h1 class="section-title">Этапы создания современного сайта</h1>
+                <p class="section-lead">Последовательный процесс разработки от анализа задачи и прототипирования до адаптивной вёрстки и публикации.</p>
+            </header>
+
+            <div class="steps-grid">
+                <article class="step-card" id="step-1">
+                    <div class="step-card__top">
+                        <span class="step-card__num">01</span>
+                        <h2 class="step-card__title">Анализ и постановка задачи</h2>
+                    </div>
+                    <p class="step-card__text">Определяем цели проекта, изучаем аудиторию и формируем перечень ключевых разделов. На этом этапе создаётся структура будущих страниц.</p>
+                </article>
+
+                <article class="step-card" id="step-2">
+                    <div class="step-card__top">
+                        <span class="step-card__num">02</span>
+                        <h2 class="step-card__title">Прототипирование</h2>
+                    </div>
+                    <p class="step-card__text">Прорабатываем логику расположения блоков, сетку и сценарии навигации. Схематичный каркас помогает заранее проверить удобство интерфейса.</p>
+                </article>
+
+                <article class="step-card" id="step-3">
+                    <div class="step-card__top">
+                        <span class="step-card__num">03</span>
+                        <h2 class="step-card__title">Визуальный дизайн</h2>
+                    </div>
+                    <p class="step-card__text">Подбираем цветовую палитру, типографику, отступы и акценты. Формируем единый стиль карточек, кнопок и декоративных элементов.</p>
+                </article>
+
+                <article class="step-card" id="step-4">
+                    <div class="step-card__top">
+                        <span class="step-card__num">04</span>
+                        <h2 class="step-card__title">Семантическая вёрстка</h2>
+                    </div>
+                    <p class="step-card__text">Переносим макет в чистый HTML-код с использованием логических тегов для шапки, основного контента, карточек и подвала страницы.</p>
+                </article>
+
+                <article class="step-card" id="step-5">
+                    <div class="step-card__top">
+                        <span class="step-card__num">05</span>
+                        <h2 class="step-card__title">Стилизация и адаптив</h2>
+                    </div>
+                    <p class="step-card__text">Настраиваем сетку на CSS Grid и Flexbox, оформляем состояния наведения и обеспечиваем корректное отображение на планшетах и смартфонах.</p>
+                </article>
+
+                <article class="step-card" id="step-6">
+                    <div class="step-card__top">
+                        <span class="step-card__num">06</span>
+                        <h2 class="step-card__title">Проверка и публикация</h2>
+                    </div>
+                    <p class="step-card__text">Тестируем отображение на разных экранах, проверяем работу интерактивного меню и размещаем готовый проект на GitHub Pages.</p>
+                </article>
             </div>
         </div>
     </main>
 
-    <footer class="footer">
-        <div class="footer__container">
-            <p class="footer__text">Sample text. Click to select the text box. Click again or double click to start editing the text.</p>
-        </div>
-        <div class="backlink">
-            <a href="#">Website Design</a> created with <a href="#">Static Website Generator</a>.
+    <footer class="site-footer" id="about">
+        <div class="container footer-inner">
+            <p class="footer-desc">Учебный проект по дисциплине «Основы HTML/CSS» — адаптивная сетка из шести нумерованных карточек.</p>
+            <div class="footer-nav">
+                <a href="#top">Наверх</a>
+                <span aria-hidden="true">•</span>
+                <a href="#workflow">К этапам</a>
+            </div>
         </div>
     </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const siteNav = document.getElementById('siteNav');
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = siteNav.classList.toggle('is-open');
+            menuToggle.classList.toggle('is-active', isOpen);
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        siteNav.querySelectorAll('.site-nav__link').forEach((link) => {
+            link.addEventListener('click', () => {
+                siteNav.classList.remove('is-open');
+                menuToggle.classList.remove('is-active');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+    </script>
 </body>
 </html>
